@@ -9,7 +9,7 @@
 > - **Ya se descifró en 1571.** El archivo guarda aparte el [descifrado de la época](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3551791).
 >   Lo encontramos después de leer la carta.
 > - **La clave ha salido solo de los signos**, y ese descifrado la confirma: 94 % de parecido.
-> - **Falta** saber si la clave ya está impresa, y que lo revise una persona experta.
+> - Aviso en Cyphersolver: [5468](https://github.com/dbourdeau/cyphersolver/issues/5468). **Falta** saber si la clave ya está impresa, y que lo revise una persona experta.
 
 **Ir a:** [Contexto y personajes](#contexto-histórico-y-personajes) · [Qué dice](#qué-dice-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [Pruebas](#todas-las-pruebas-en-orden) · [Límites](#límites) · [Reproducirlo](#cómo-reproducirlo)
 

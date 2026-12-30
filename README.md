@@ -9,7 +9,7 @@
 > - **It was already deciphered in 1571.** The archive keeps the [decipherment of the time](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3551791)
 >   as a separate item. We found it after reading the letter.
 > - **The key came from the signs alone**, and that decipherment confirms it: 94 % alike.
-> - **Still needed:** to find out whether the key is already in print, and review by an expert.
+> - Notice on Cyphersolver: [5468](https://github.com/dbourdeau/cyphersolver/issues/5468). **Still needed:** to find out whether the key is already in print, and review by an expert.
 
 **Go to:** [Context and people](#historical-context-and-people) · [What it says](#what-it-says-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) · [Tests](#all-tests-in-order) · [Limits](#limits) · [Reproduce it](#how-to-reproduce-it)
 
