@@ -14,10 +14,10 @@
 | 1401,142 | 1-7-1571 | Tres renglones de cifra, con el margen | Copiada y leída entera |
 | 1401,121 | 13-5-1571 | Seis renglones de cifra, con el margen | Comprobado el comienzo |
 | 1401,154 | 6-7-1571 | Dos páginas de cifra, con el margen | Comprobado el comienzo |
-| 1401,122 y 129 | 17 y 25-5-1571 | Descifrados de otras dos cartas | Vistos; originales en cifra, no localizados |
+| 1401,110, 122 y 129 | 25-3, 17-5 y 25-5-1571 | Descifrados de otras tres cartas | Vistos; originales en cifra, no localizados |
 | 1401,224 | 9-6-1571 | Francés de Álava, en claro, sobre la cifra general | Leída |
 
-De las demás cartas de Oviedo de 1571 se ha mirado solo la primera página, en claro en todas. La 1401,113 no se puede abrir: el visor da error.
+De otras 28 cartas de Oviedo de 1571 se ha mirado solo la primera página, en miniatura, y está en claro. La 1401,113 no se puede abrir: el visor da error. Sin mirar: las copias de cartas a otras personas (1401,115, 116, 153, 162 y 171).
 
 ## Cómo funciona la cifra
 - El **número** es la consonante, en orden alfabético: 2 b, 3 c, 4 d, 6 g, 7 h, 8 l, 9 m, 10 n, 11 p, 12 qu, 13 r, 14 s, 15 t. El 16 es x.
@@ -27,7 +27,7 @@ De las demás cartas de Oviedo de 1571 se ha mirado solo la primera página, en 
 - **Palabras:** números altos con raya encima (62 negocio, 80 duque de Florencia, 93 reyno, 96 rey de Francia) y grupos de letras (cor franceses, cur Francia, li V. M.d).
 - `.N.` anula el signo anterior (2.02).
 
-El 5 (f), el 22 y el 27 no salen en esta carta: su valor es el que pide el orden, sin comprobar. También el 19, el 23 y el 24 como vocales.
+El 5 y el 22 no salen en las dos cartas copiadas; por el orden les tocarían la f y la e, sin comprobar. Como vocales, el 19, el 23, el 24 y el 27 salen una sola vez cada uno.
 
 ## Cómo se obtuvo
 1. El 12 lleva solo dos marcas, `;` quince veces y `*` dos: es lo que hace la q en castellano (que, qui).
