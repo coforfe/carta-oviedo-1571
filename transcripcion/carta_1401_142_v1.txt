@@ -1,0 +1,8 @@
+# AGS, EST,LEG,1401,142 (PARES 3551911), Oviedo a Felipe II, 1-7-1571, imagen 1. Tres renglones de cifra. Copiado el 30-12-2026 en el visor.
+# No es una lectura a ciegas: el descifrado del margen está a la vista en la misma página. La tabla v1 ya estaba cerrada.
+1.01 A 17 10* 10 6p 10+ 4; Z+ 14 3+ 9p 10* 3' 13; 8+ 14 62= 14
+1.02 12; 14; 9; 20 14 21* E* 20 13; 10 20 10 3* 23' 10* 14; 21; 15+ 14 3+ 9+
+1.03 {li} 8+ 9' 10 4' /
+# Margen, letra de la época:
+# «y a ninguno dellos comunicaré los negocios que se me escrivieren en cifra ni secretos como V. m.d lo manda /»
+# Al lado de «como conviene mudarse la Cifra general», en claro en la carta, el margen dice: «ya se ha hecho».
