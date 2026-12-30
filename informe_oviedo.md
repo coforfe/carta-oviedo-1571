@@ -13,8 +13,8 @@
 | 1401,137 | 2-6-1571 | Su descifrado de la época | Copiado y cotejado |
 | 1401,142 | 1-7-1571 | Tres renglones de cifra, con el margen | Copiada y leída entera |
 | 1401,121 | 13-5-1571 | Seis renglones de cifra, con el margen | Comprobado el comienzo |
-| 1401,154 | 6-7-1571 | Dos páginas de cifra, con el margen | Comprobado el comienzo |
-| 1401,110, 122 y 129 | 25-3, 17-5 y 25-5-1571 | Descifrados de otras tres cartas | Vistos; originales en cifra, no localizados |
+| 1401,154 | 6-7-1571 | Dos páginas de cifra, con el margen | Leído el margen de la primera; comprobado el comienzo de la cifra |
+| 1401,110, 122 y 129 | 25-3, 17-5 y 25-5-1571 | Descifrados de otras tres cartas | Leído el del 25 de mayo; los otros, solo vistos. Originales en cifra, no localizados |
 | 1401,224 | 9-6-1571 | Francés de Álava, en claro, sobre la cifra general | Leída |
 
 De otras 28 cartas de Oviedo de 1571 se ha mirado solo la primera página, en miniatura, y está en claro. La 1401,113 no se puede abrir: el visor da error. Sin mirar: las copias de cartas a otras personas (1401,115, 116, 153, 162 y 171).
