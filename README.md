@@ -28,7 +28,7 @@ This is a historical and linguistic study. «Cipher», «key» and «decipher» 
 
 ### What we know
 
-- **The key came from counting the signs** (checked): it was saved before any decipherment was known, and gives 377 of the 381 signs that carry text.
+- **The key came from counting the signs** (checked): it was saved before any decipherment was known, and gives 376 of the 381 signs that carry text.
 - **The decipherment of the time confirms it** (checked): 94 % alike; the best of a thousand shuffled keys, 36 % (test 1).
 - **It is an orderly cipher**: the numbers are the consonants in alphabetical order and a small mark gives the vowel.
 - **Oviedo used it in more letters of 1571** (checked): 13 May, 1 July and 6 July, all three with the decipherment in the margin.
@@ -95,7 +95,7 @@ mark. The rest came from frequency and from the sense.
 
 ![Four signs from the letter: 3 with a stroke above, ca; 13 with no mark, r; 15 with a stroke above, ta; 14 with no mark, s](docs/img/syllables.svg)
 
-*«Cartas» (letters), line 1.01 of the [copy](transcripcion/copia_v2.txt). Our own drawing: the shapes are schematic.*
+*«Cartas» (letters), line 1.01 of the [copy](transcripcion/copia_v3.txt). Our own drawing: the shapes are schematic.*
 
 **The numbers are the consonant**
 
@@ -106,6 +106,7 @@ mark. The rest came from frequency and from the sense.
 | 4 | d | 10 | n | 15 | t |
 | 6 | g | 11 | p | 16 | x |
 | 7 | h | 12 | qu | Σ | v |
+| q with a straight foot | ñ (3) | | | | |
 
 **The mark gives the vowel.** With no mark, the consonant stands alone.
 
@@ -147,14 +148,21 @@ mark. The rest came from frequency and from the sense.
 
 **An N between dots** cancels the sign before it.
 
-*(1): it occurs only in the letter of 1 July, and its margin gives it. (2): given by the decipherment of the time. The numbers 5 and 22 do not occur in
+*(1): it occurs only in the letter of 1 July, and its margin gives it. (2): given by the decipherment of the time. (3): it occurs once, with a dot, in «compañía»; the sense and the decipherment call for it. The numbers 5 and 22 do not occur in
 the two letters copied; by their place they should be f and e, unchecked.*
 
-**How certain it is.** Of the 381 signs that carry text, 377 (99 %) are read with the table closed before the decipherment was known, and 4 (1 %) are
-given by that decipherment. None is left unread. Here it is [sign by sign](resultados/lectura_por_signos_v2.txt).
+**How certain it is.** Of the 381 signs that carry text, 376 (99 %) are read with the table closed before the decipherment was known; 4 are given by
+that decipherment, and one, the ñ, by the sense and the decipherment. None is left unread. Whoever enciphered it made two slips: «trasado» for «tratado» and «do Francia» for «de Francia».
+Here it is [sign by sign](resultados/lectura_por_signos_v3.txt).
 <!-- /clave -->
 
 ## Recent changes and conclusions
+
+### One sign corrected: the ñ of «compañía» · 30 December 2026
+
+- Dan Bourdeau's review on Cyphersolver pointed it out ([notice 5468](https://github.com/dbourdeau/cyphersolver/issues/5468)): the sign we had copied as a 9 gave «compamia».
+- Looked at again on PARES, it is not a 9. It is a q with a straight foot and a dot above: probably «ñi». The reading does not change; the copy, the table and the count do, in new files.
+- In «venido do Francia» the signs are copied correctly: the slip belongs to whoever enciphered the letter.
 
 ### The letter is read, and the decipherment of 1571 confirms it · 30 December 2026
 
@@ -187,7 +195,7 @@ The programs only read the transcriptions of these letters. See [`datos/PROCEDEN
 
 ```bash
 python3 -I analisis/prueba1_descifrado_epoca.py .
-python3 -I analisis/leer.py . transcripcion/copia_v2.txt
+python3 -I analisis/leer.py . transcripcion/copia_v3.txt
 python3 -I analisis/leer.py . transcripcion/carta_1401_142_v1.txt
 python3 -I analisis/dibujo_cifra.py .
 ```

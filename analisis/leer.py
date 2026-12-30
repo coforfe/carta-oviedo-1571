@@ -1,7 +1,7 @@
-"""Lectura por signos de una copia con la tabla v2, y recuento. Uso: python3 -I analisis/leer.py . transcripcion/copia_v2.txt"""
+"""Lectura por signos de una copia con la tabla v3, y recuento. Uso: python3 -I analisis/leer.py . transcripcion/copia_v3.txt"""
 import sys, re, pathlib
 R = pathlib.Path(sys.argv[1]).resolve(); sys.dont_write_bytecode = True; sys.path.insert(0, str(R / "analisis"))
-import tabla_v1 as V1, tabla_v2 as T
+import tabla_v1 as V1, tabla_v3 as T
 n = dict(signos=0, tabla_v1=0, de_la_epoca=0, anulados=0, sin_leer=0)
 for l in (R / sys.argv[2]).read_text().splitlines():
     if l[:1] == "#": continue

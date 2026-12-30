@@ -45,7 +45,11 @@ El 5 y el 22 no salen en las dos cartas copiadas; por el orden les tocarían la 
 Con la tabla v1 se leen 41 de sus 44 signos: «y a ninguno de llos comunicaré los [negocio]s que se me escrivieren en ci[fra], ni secretos, como [V. M.d] lo manda». No es a ciegas: el margen está en la misma página.
 
 ## Recuento
-381 signos con texto y uno anulado. 377 (99,0 %) los da la tabla v1; 4 (franceses, Francia, duque de Florencia, V. M.d), el descifrado de la época. Ninguno queda sin leer.
+381 signos con texto y uno anulado. 376 (98,7 %) los da la tabla v1; 4 (franceses, Francia, duque de Florencia, V. M.d), el descifrado de la época; y uno (ñi, en «compañía»), el sentido y ese descifrado. Ninguno queda sin leer.
+
+**Corrección del 2026-12-30.** Hasta la copia v2, el segundo signo de 1.03 estaba copiado como `9*`, que da «compamia». Lo señaló la revisión de Cyphersolver (aviso 5468). Mirado otra vez en PARES, hasta 18 aumentos, es una q con el pie recto y un punto encima; los otros diez 9 mirados en esa página tienen el rabo curvo. Están en archivos nuevos la copia (`copia_v3.txt`), la tabla (`tabla_v3.py`) y la lectura (`lectura_por_signos_v3.txt`). El recuento anterior era 377. Quien miró ya conocía la lectura. La prueba 1 no se ha repetido: usa la copia v1, tal como estaba.
+
+**Por palabras,** la revisión de Cyphersolver cuenta 158 de 161 (98,1 %), antes de esta corrección. Los otros dos huecos son descuidos de quien cifró: «trasado» (1.13) y «do Francia» (1.08).
 
 ## ¿Es la «cifra general»?
 - **Comprobado:** el 9 de junio de 1571 Francés de Álava pide al embajador en Génova que dé «por condenada perpetuamente la cifra general, porque yo tengo por cierto que está adulterada» (1401,224). El 1 de julio Oviedo escribe al rey que «conviene mudarse la cifra general», y al margen se anota «ya se ha hecho».

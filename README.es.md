@@ -28,7 +28,7 @@ Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifra
 
 ### Lo que sabemos
 
-- **La clave salió de contar los signos** (comprobado): se guardó antes de conocer ningún descifrado y da 377 de los 381 signos con texto.
+- **La clave salió de contar los signos** (comprobado): se guardó antes de conocer ningún descifrado y da 376 de los 381 signos con texto.
 - **El descifrado de la época la confirma** (comprobado): 94 % de parecido; la mejor de mil claves barajadas, 36 % (prueba 1).
 - **Es una cifra ordenada**: los números son las consonantes en orden alfabético y una marca pequeña da la vocal.
 - **Oviedo la usó en más cartas de 1571** (comprobado): 13 de mayo, 1 de julio y 6 de julio, las tres con el descifrado al margen.
@@ -94,7 +94,7 @@ por el sentido.
 
 ![Cuatro signos de la carta: 3 con trazo encima, ca; 13 sin marca, r; 15 con trazo encima, ta; 14 sin marca, s](docs/img/silabas.svg)
 
-*«Cartas», renglón 1.01 de la [copia](transcripcion/copia_v2.txt). Dibujo propio: las formas son esquemáticas.*
+*«Cartas», renglón 1.01 de la [copia](transcripcion/copia_v3.txt). Dibujo propio: las formas son esquemáticas.*
 
 **Los números son la consonante**
 
@@ -105,6 +105,7 @@ por el sentido.
 | 4 | d | 10 | n | 15 | t |
 | 6 | g | 11 | p | 16 | x |
 | 7 | h | 12 | qu | Σ | v |
+| q con pie recto | ñ (3) | | | | |
 
 **La marca da la vocal.** Sin marca, la consonante va sola.
 
@@ -146,14 +147,21 @@ por el sentido.
 
 **Una N entre puntos** anula el signo anterior.
 
-*(1): solo sale en la carta del 1 de julio, y lo da su margen. (2): lo da el descifrado de la época. El 5 y el 22 no salen en las dos cartas copiadas;
+*(1): solo sale en la carta del 1 de julio, y lo da su margen. (2): lo da el descifrado de la época. (3): sale una vez, con punto, en «compañía»; lo piden el sentido y el descifrado. El 5 y el 22 no salen en las dos cartas copiadas;
 por el orden les tocarían la f y la e, sin comprobar.*
 
-**Cuánta seguridad hay.** De los 381 signos con texto, 377 (99 %) se leen con la tabla cerrada antes de conocer el descifrado, y 4 (1 %) los da ese
-descifrado. Ninguno queda sin leer. Está [signo a signo](resultados/lectura_por_signos_v2.txt).
+**Cuánta seguridad hay.** De los 381 signos con texto, 376 (99 %) se leen con la tabla cerrada antes de conocer el descifrado; 4 los da ese
+descifrado, y uno, la ñ, el sentido y el descifrado. Ninguno queda sin leer. Quien cifró tuvo dos descuidos: «trasado» por «tratado» y «do Francia» por «de Francia».
+Está [signo a signo](resultados/lectura_por_signos_v3.txt).
 <!-- /clave -->
 
 ## Cambios recientes y conclusiones
+
+### Corregido un signo: la ñ de «compañía» · 30 de diciembre de 2026
+
+- Lo señaló la revisión de Dan Bourdeau en Cyphersolver ([aviso 5468](https://github.com/dbourdeau/cyphersolver/issues/5468)): el signo que habíamos copiado como un 9 daba «compamia».
+- Mirado otra vez en PARES, no es un 9. Es una q con el pie recto y un punto encima: probablemente «ñi». La lectura no cambia; cambian la copia, la tabla y el recuento, en archivos nuevos.
+- En «venido do Francia» los signos están bien copiados: el descuido es de quien cifró.
 
 ### La carta se lee, y el descifrado de 1571 lo confirma · 30 de diciembre de 2026
 
@@ -185,7 +193,7 @@ Los programas solo leen las transcripciones de estas cartas. Ver [`datos/PROCEDE
 
 ```bash
 python3 -I analisis/prueba1_descifrado_epoca.py .
-python3 -I analisis/leer.py . transcripcion/copia_v2.txt
+python3 -I analisis/leer.py . transcripcion/copia_v3.txt
 python3 -I analisis/leer.py . transcripcion/carta_1401_142_v1.txt
 python3 -I analisis/dibujo_cifra.py .
 ```

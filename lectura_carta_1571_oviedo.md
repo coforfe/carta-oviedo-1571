@@ -17,5 +17,7 @@ En claro: «Guarde N. S. por largos años la Real Persona de V. M.d como la Chri
 
 ## Lo dudoso
 - «trasado» (1.13): los signos dan «tra sa do», con un 14 claro, visto a más aumento; el descifrado de la época escribe «tratado». Parece un error al cifrar: un 14 por un 15.
+- «de [Francia]» (1.08): los signos dan «do»; el mismo signo dos veces seguidas, en «venido do». Es un descuido de quien cifró.
+- «compañía» (1.03): el signo de «ñi» es una q con el pie recto y un punto encima, y no sale más. Lo piden el sentido y el descifrado de la época.
 - «advirtiría»: así en la cifra; el descifrado de la época, «advertiría».
 - Los signos de «franceses», «Francia», «duque de Florencia» y «V. M.d» se han leído con el descifrado de la época, no con la cifra sola.

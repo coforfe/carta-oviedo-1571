@@ -17,5 +17,7 @@ In clear: "May Our Lord keep the Royal Person of Your Majesty for long years, as
 
 ## What is doubtful
 - "discussed" (1.13): the signs give "tra sa do", with a clear 14 on closer view; the decipherment of the time writes "tratado". It looks like a slip in the enciphering: a 14 for a 15.
+- "from [France]" (1.08): the signs give "do" instead of "de"; the same sign twice in a row, in "venido do". It is a slip in the enciphering.
+- "company" (1.03): the sign for "ñi" is a q with a straight foot and a dot above, and it does not occur again. The sense and the decipherment of the time call for it.
 - "advirtiría": so in the cipher; the decipherment of the time has "advertiría".
 - The signs for "Frenchmen", "France", "duke of Florence" and "Your Majesty" were read with the decipherment of the time, not from the cipher alone.
